@@ -1,0 +1,18 @@
+# Generated index and cache
+rule_kb.json
+rule_kb.pdf_cache.json
+*.pyc
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# Tool-specific config (generated locally)
+.cursor/
+.claude/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

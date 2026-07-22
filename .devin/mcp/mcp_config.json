@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "rule-kb": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "C:\\Users\\sunil\\.devin\\mcp\\rule_kb_mcp_server.py"
+      ],
+      "description": "Local rule/spec knowledge base (rule_kb) search tool.",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
